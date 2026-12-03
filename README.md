@@ -1,8 +1,8 @@
 # The World in One Page — 3 December 2026
 
-[![make.fun](https://make.fun/badge/bounty/news-image-20261203)](https://make.fun/bounty/news-image-20261203)
-[![make.fun](https://make.fun/badge/entry/makefun-news-20261203)](https://make.fun/bounty/news-image-20261203)
-[![make.fun](https://make.fun/badge/competition/news-image-20261203)](https://make.fun/bounty/news-image-20261203)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/wayangprint/makefun-news-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/wayangprint/makefun-news-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 A photorealistic one-page newspaper image summing up world news on
 Thursday 3 December 2026. This is an entry for the make.fun bounty
